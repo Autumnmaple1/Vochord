@@ -1,0 +1,38 @@
+{
+  "@@locale": "zh",
+  "appTitle": "Vochord",
+  "tagline": "本地和声工作站",
+  "newProject": "新建项目",
+  "openProject": "打开",
+  "deleteProject": "删除",
+  "renameProject": "重命名",
+  "emptyTitle": "还没有项目",
+  "emptyHint": "点「新建项目」开始你的第一段和声",
+  "projectNameLabel": "项目名称",
+  "projectNameHint": "给这个项目起个名字",
+  "cancel": "取消",
+  "confirm": "确定",
+  "create": "创建",
+  "save": "保存",
+  "delete": "删除",
+  "deleteConfirmTitle": "删除项目",
+  "deleteConfirmMessage": "确定删除「{name}」吗？所有录音和导出都会被永久删除，无法恢复。",
+  "@deleteConfirmMessage": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "duplicateName": "已存在同名项目",
+  "settings": "设置",
+  "headphonesHint": "请戴上耳机，避免伴奏漏入麦克风",
+  "trackCount": "{count} 条音轨",
+  "@trackCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "projectFolder": "项目文件夹",
+  "permissionDenied": "权限被拒绝",
+  "storagePermissionTitle": "需要存储权限",
+  "storagePermissionMessage": "Vochord 需要访问「所有文件」才能在 Music/Vochord/ 下创建可见的项目文件夹。点击下方按钮，在系统设置中开启后返回。"
+}

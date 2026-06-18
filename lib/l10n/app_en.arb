@@ -1,0 +1,38 @@
+{
+  "@@locale": "en",
+  "appTitle": "Vochord",
+  "tagline": "Local harmony workstation",
+  "newProject": "New project",
+  "openProject": "Open",
+  "deleteProject": "Delete",
+  "renameProject": "Rename",
+  "emptyTitle": "No projects yet",
+  "emptyHint": "Tap “New project” to lay down your first harmony",
+  "projectNameLabel": "Project name",
+  "projectNameHint": "Name this project",
+  "cancel": "Cancel",
+  "confirm": "OK",
+  "create": "Create",
+  "save": "Save",
+  "delete": "Delete",
+  "deleteConfirmTitle": "Delete project",
+  "deleteConfirmMessage": "Delete “{name}”? All recordings and exports will be permanently lost.",
+  "@deleteConfirmMessage": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "duplicateName": "A project with this name already exists",
+  "settings": "Settings",
+  "headphonesHint": "Wear headphones so the guide mix doesn't leak into the mic",
+  "trackCount": "{count} track(s)",
+  "@trackCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "projectFolder": "Project folder",
+  "permissionDenied": "Permission denied",
+  "storagePermissionTitle": "Storage permission needed",
+  "storagePermissionMessage": "Vochord needs “All files access” to create a visible project folder under Music/Vochord/. Tap the button below, enable it in system settings, then come back."
+}
